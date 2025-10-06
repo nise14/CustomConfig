@@ -1,0 +1,11 @@
+@CustomConfiguration_HostAddress = http://localhost:5265
+
+GET {{CustomConfiguration_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{CustomConfiguration_HostAddress}}/GetValue/
+Accept: application/json
+
+###
